@@ -16,3 +16,4 @@ Holberton School exercises on conditions, loops and functions in Python.
 - `11-pow.py`: function that computes a to the power of b.
 - `12-fizzbuzz.py`: function that prints FizzBuzz from 1 to 100.
 - `6-print_comb3.py`: prints all combinations of two different digits.
+- `5-print_comb2.py`: prints numbers from 00 to 99.
