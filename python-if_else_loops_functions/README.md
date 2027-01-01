@@ -8,3 +8,4 @@ Holberton School exercises on conditions, loops and functions in Python.
 - `1-last_digit.py`: prints the last digit of a random number.
 - `2-print_alphabet.py`: prints the lowercase alphabet.
 - `3-print_alphabt.py`: prints the alphabet without q and e.
+- `4-print_hexa.py`: prints 0 to 98 in decimal and hexadecimal.
