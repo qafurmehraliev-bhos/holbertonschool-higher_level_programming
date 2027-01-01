@@ -14,3 +14,4 @@ Holberton School exercises on conditions, loops and functions in Python.
 - `9-print_last_digit.py`: prints and returns the last digit.
 - `10-add.py`: function that adds two integers.
 - `11-pow.py`: function that computes a to the power of b.
+- `12-fizzbuzz.py`: function that prints FizzBuzz from 1 to 100.
