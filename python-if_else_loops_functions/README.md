@@ -10,3 +10,4 @@ Holberton School exercises on conditions, loops and functions in Python.
 - `3-print_alphabt.py`: prints the alphabet without q and e.
 - `4-print_hexa.py`: prints 0 to 98 in decimal and hexadecimal.
 - `7-islower.py`: function that checks for a lowercase character.
+- `8-uppercase.py`: function that prints a string in uppercase.
