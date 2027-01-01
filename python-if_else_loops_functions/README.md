@@ -11,3 +11,4 @@ Holberton School exercises on conditions, loops and functions in Python.
 - `4-print_hexa.py`: prints 0 to 98 in decimal and hexadecimal.
 - `7-islower.py`: function that checks for a lowercase character.
 - `8-uppercase.py`: function that prints a string in uppercase.
+- `9-print_last_digit.py`: prints and returns the last digit.
